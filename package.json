@@ -1,6 +1,6 @@
 {
   "name": "@bahantracker/web",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Shared code for the BahanTracker web sites",
   "private": true,
   "type": "module",
