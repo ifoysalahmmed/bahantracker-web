@@ -10,6 +10,7 @@ interface SidePanelProps {
   onClosed?: () => void;
   title: string;
   footer?: ReactNode;
+  width?: number;
   locked?: boolean;
   guarded?: boolean;
   children: ReactNode;
@@ -25,6 +26,7 @@ export const SidePanel = ({
   onClosed,
   title,
   footer,
+  width = PANEL_WIDTH,
   locked = false,
   guarded = false,
   children,
@@ -42,7 +44,7 @@ export const SidePanel = ({
       transitionProps={{
         duration: SHEET_MOTION_MS,
       }}
-      size={phone ? '100%' : PANEL_WIDTH}
+      size={phone ? '100%' : width}
       closeOnClickOutside={!locked && !guarded}
       closeOnEscape={!locked}
       styles={{
